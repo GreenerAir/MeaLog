@@ -14,7 +14,7 @@
         tools:targetApi="31">
 
         <activity
-            android:name=".demise.LogIn"
+            android:name=".intro.LogIn"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -23,7 +23,7 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".demise.SignIn"
+            android:name=".intro.SignIn"
             android:exported="true">
         </activity>
         <activity
