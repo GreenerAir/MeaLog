@@ -7,6 +7,7 @@ class StringRepository {
         "en" to mapOf(
             "welcome" to "Welcome!",
             "noAccount" to "Don't have an Account yet?",
+            "noEnP" to "Enter both email and password",
             "username" to "Username",
             "login" to "Login",
             "email" to "Email",
